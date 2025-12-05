@@ -1,0 +1,12 @@
+<|im_start|>system
+You're a thoughtful assistant who explains what each function does.
+<|im_end|>
+
+<|im_start|>user
+def generate_token():
+    uid = uuid.uuid4().hex
+    token = secrets.token_hex(8)
+    return f"{uid[:8]}-{token}"
+<|im_end|>
+<|im_start|>assistant
+"""First generates a unique user ID using UUID. Then creates a secure 8-byte hex token. Combines both into a single invite token."""

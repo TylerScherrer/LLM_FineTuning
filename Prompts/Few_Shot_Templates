@@ -1,0 +1,23 @@
+<|im_start|>system
+You are a helpful assistant that writes Python docstrings.
+<|im_end|>
+
+<|im_start|>user
+def add(a, b): return a + b
+<|im_end|>
+<|im_start|>assistant
+"""Add two numbers and return the result."""
+<|im_end|>
+
+<|im_start|>user
+def divide(x, y): return x / y
+<|im_end|>
+<|im_start|>assistant
+"""Divide x by y and return the result."""
+<|im_end|>
+
+<|im_start|>user
+def get_name(user): return user.name
+<|im_end|>
+<|im_start|>assistant
+"""Retrieve the name attribute from a user object."""
